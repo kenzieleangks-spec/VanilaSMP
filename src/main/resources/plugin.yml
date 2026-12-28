@@ -19,12 +19,6 @@ commands:
   ranks:
     description: Open ranks list GUI
     usage: /ranks
-  register:
-    description: Register akun
-    usage: /register <password> <password>
-  login:
-    description: Login akun
-    usage: /login <password>
   clearlag:
     description: Force clear lag
     permission: vanilasmp.admin
