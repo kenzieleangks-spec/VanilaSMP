@@ -69,3 +69,8 @@ clearlag:
 home:
   max_homes: 30
   max_homes_op: 30
+
+auto_restart:
+  enabled: true
+  interval_hours: 4
+  warn_seconds: [60, 30, 10, 5, 4, 3, 2, 1]
