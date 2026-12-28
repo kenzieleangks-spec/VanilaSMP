@@ -1,0 +1,15 @@
+name: VanilaSMP
+version: 1.0.0
+main: com.vanilasmp.VanilaSMP
+api-version: "1.21"
+authors:
+  - DeepSeek
+  - ChatGPT
+  - Kenzie
+  - DrNezza
+description: Stats GUI + TAB plugin for Vanila SMP
+
+commands:
+  stats:
+    description: Open stats GUI
+    usage: /stats
