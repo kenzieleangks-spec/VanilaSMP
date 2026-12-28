@@ -66,10 +66,6 @@ clearlag:
   interval_minutes: 20
   message: "§e[ClearLag] §fSemua item di ground telah dibersihkan!"
 
-login:
-  timeout_seconds: 60
-  min_password_length: 6
-
 home:
   max_homes: 30
   max_homes_op: 30
