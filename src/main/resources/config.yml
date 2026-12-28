@@ -61,3 +61,15 @@ points:
 tab:
   header: "§6§lVanila SMP"
   footer_format: "§7Uptime: §f%uptime% §8| §7Playtime: §f%playtime% §8| §7Rank: §e%rank% §7(%percent%%)"
+
+clearlag:
+  interval_minutes: 20
+  message: "§e[ClearLag] §fSemua item di ground telah dibersihkan!"
+
+login:
+  timeout_seconds: 60
+  min_password_length: 6
+
+home:
+  max_homes: 30
+  max_homes_op: 30
